@@ -1,0 +1,9 @@
+# Versions used for the paper (Python 3.12, macOS arm64)
+numpy==2.2.6
+scipy==1.16.3
+opencv-python==4.12.0.88
+scikit-learn==1.8.0
+scikit-image==0.26.0
+joblib==1.5.3
+torch==2.9.1
+torchvision==0.24.1

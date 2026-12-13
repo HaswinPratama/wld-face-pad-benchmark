@@ -1,0 +1,61 @@
+{
+ "machine": "Apple M2, 1 CPU thread",
+ "feature_ms": {
+  "lbp": 0.5288697953801602,
+  "cta": 3.1430539599386975,
+  "wld": 3.0924304149812087,
+  "cnn": 0.0
+ },
+ "classifier_ms": {
+  "lbp": 0.16447375062853098,
+  "cta": 0.8814991707913578,
+  "wld": 0.09462167043238878,
+  "cnn": 7.208948340266943
+ },
+ "model": {
+  "lbp": {
+   "dim": 531,
+   "n_sv": 552,
+   "params": 293664,
+   "mb_float32": 1.174656,
+   "n_sv_all": {
+    "oulu": 552,
+    "msu": 435,
+    "celeba": 6598,
+    "hifi": 10403,
+    "replay": 2846
+   }
+  },
+  "cta": {
+   "dim": 3186,
+   "n_sv": 666,
+   "params": 2122542,
+   "mb_float32": 8.490168,
+   "n_sv_all": {
+    "oulu": 666,
+    "msu": 1962,
+    "celeba": 3301,
+    "hifi": 8179,
+    "replay": 2157
+   }
+  },
+  "wld": {
+   "dim": 144,
+   "n_sv": 477,
+   "params": 69165,
+   "mb_float32": 0.27666,
+   "n_sv_all": {
+    "oulu": 477,
+    "msu": 403,
+    "celeba": 4502,
+    "hifi": 6630,
+    "replay": 852
+   }
+  },
+  "cnn": {
+   "params": 1519906,
+   "mb_float32": 6.079624
+  }
+ },
+ "face_detection_ms": 18.438591668382287
+}

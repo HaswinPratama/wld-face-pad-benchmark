@@ -1,0 +1,16 @@
+# written by the pipeline
+manifests/
+cache/
+features/
+results/
+logs/
+paper/generated/
+
+# databases and the face detector model are not distributed
+data/
+models/
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
