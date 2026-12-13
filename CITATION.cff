@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "WLD Face PAD Benchmark"
+type: software
+version: "1.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/HaswinPratama/wld-face-pad-benchmark"
+keywords:
+  - face anti-spoofing
+  - presentation attack detection
+  - Weber local descriptor
+  - local binary patterns
+  - illumination invariance
+  - cross-dataset evaluation
+authors:
+  - family-names: Pratama
+    given-names: M. Haswin Anugrah
+    affiliation: Telkom University
+preferred-citation:
+  type: article
+  title: "Weber Local Descriptor for face presentation attack detection: An intra-dataset, cross-dataset, and illumination benchmark"
+  year: 2026
+  authors:
+    - family-names: Pratama
+      given-names: M. Haswin Anugrah
+      affiliation: Telkom University
+    - family-names: Rizal
+      given-names: Achmad
+      affiliation: Telkom University
+    - family-names: Irawati
+      given-names: Indrarini Dyah
+      affiliation: Telkom University
+    - family-names: Wijayanto
+      given-names: Inung
+      affiliation: Telkom University

@@ -6,9 +6,10 @@ results/
 logs/
 paper/generated/
 
-# databases and the face detector model are not distributed
+# databases are not distributed; models are downloaded by the scripts next to them
 data/
-models/
+models/*.onnx
+pretrained_models/*.npz
 
 __pycache__/
 *.pyc
